@@ -1,0 +1,14 @@
+# Ignore the data folder and everything inside it
+data/
+
+# Ignore specific large dataset folders
+cifar-10-batches-py/
+
+# Ignore Python cache folders
+__pycache__/
+.ipynb_checkpoints/
+
+# Ignore virtual environments
+env/
+venv/
+.venv/
